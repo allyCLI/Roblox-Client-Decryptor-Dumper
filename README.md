@@ -1,4 +1,4 @@
-# Sepulcher
+# Roblox Client Decryptor / Dumper
 
 Static and live Roblox client decryption / dumping toolkit for Windows x64.
 
